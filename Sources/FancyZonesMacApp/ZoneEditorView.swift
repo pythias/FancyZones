@@ -84,7 +84,9 @@ struct ZoneEditorView: View {
                             .frame(width: zone.rect.width, height: zone.rect.height)
                             .position(x: zone.rect.midX, y: zone.rect.midY)
                             .onHover { isHovering in
-                                overlayState.highlightIndex = isHovering ? index : nil
+                                Task { @MainActor in
+                                    overlayState.highlightIndex = isHovering ? index : nil
+                                }
                             }
                     }
                 }
