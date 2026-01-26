@@ -1,0 +1,189 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1F7D2AA2C0A0001000A0001 /* FancyZonesMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F7D2A52C0A0001000A0001 /* FancyZonesMacApp.swift */; };
+		A1F7D2AB2C0A0001000A0001 /* ZoneEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F7D2A62C0A0001000A0001 /* ZoneEditorView.swift */; };
+		A1F7D2AC2C0A0001000A0001 /* ZoneModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F7D2A72C0A0001000A0001 /* ZoneModels.swift */; };
+		A1F7D2AD2C0A0001000A0001 /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F7D2A82C0A0001000A0001 /* WindowManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1F7D29E2C0A0001000A0001 /* FancyZonesMacApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = FancyZonesMacApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1F7D2A52C0A0001000A0001 /* FancyZonesMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FancyZonesMacApp.swift; sourceTree = "<group>"; };
+		A1F7D2A62C0A0001000A0001 /* ZoneEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoneEditorView.swift; sourceTree = "<group>"; };
+		A1F7D2A72C0A0001000A0001 /* ZoneModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoneModels.swift; sourceTree = "<group>"; };
+		A1F7D2A82C0A0001000A0001 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
+		A1F7D2AF2C0A0001000A0001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		A1F7D29C2C0A0001000A0001 = {
+			isa = PBXGroup;
+			children = (
+				A1F7D2A22C0A0001000A0001 /* FancyZonesMacApp */,
+				A1F7D29F2C0A0001000A0001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1F7D29F2C0A0001000A0001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1F7D29E2C0A0001000A0001 /* FancyZonesMacApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1F7D2A22C0A0001000A0001 /* FancyZonesMacApp */ = {
+			isa = PBXGroup;
+			children = (
+				A1F7D2A52C0A0001000A0001 /* FancyZonesMacApp.swift */,
+				A1F7D2A62C0A0001000A0001 /* ZoneEditorView.swift */,
+				A1F7D2A72C0A0001000A0001 /* ZoneModels.swift */,
+				A1F7D2A82C0A0001000A0001 /* WindowManager.swift */,
+				A1F7D2AF2C0A0001000A0001 /* Info.plist */,
+			);
+			name = FancyZonesMacApp;
+			path = Sources/FancyZonesMacApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1F7D2A02C0A0001000A0001 /* FancyZonesMacApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1F7D2C12C0A0001000A0001 /* Build configuration list for PBXNativeTarget "FancyZonesMacApp" */;
+			buildPhases = (
+				A1F7D2A12C0A0001000A0001 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FancyZonesMacApp;
+			productName = FancyZonesMacApp;
+			productReference = A1F7D29E2C0A0001000A0001 /* FancyZonesMacApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1F7D29D2C0A0001000A0001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1F7D2A02C0A0001000A0001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1F7D2C22C0A0001000A0001 /* Build configuration list for PBXProject "FancyZonesMacApp" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = A1F7D29C2C0A0001000A0001;
+			productRefGroup = A1F7D29F2C0A0001000A0001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1F7D2A02C0A0001000A0001 /* FancyZonesMacApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1F7D2A12C0A0001000A0001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1F7D2AA2C0A0001000A0001 /* FancyZonesMacApp.swift in Sources */,
+				A1F7D2AB2C0A0001000A0001 /* ZoneEditorView.swift in Sources */,
+				A1F7D2AC2C0A0001000A0001 /* ZoneModels.swift in Sources */,
+				A1F7D2AD2C0A0001000A0001 /* WindowManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1F7D2B22C0A0001000A0001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Sources/FancyZonesMacApp/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FancyZonesMacApp;
+				PRODUCT_NAME = FancyZonesMacApp;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A1F7D2B42C0A0001000A0001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = "Sources/FancyZonesMacApp/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FancyZonesMacApp;
+				PRODUCT_NAME = FancyZonesMacApp;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A1F7D2B02C0A0001000A0001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A1F7D2B12C0A0001000A0001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1F7D2C12C0A0001000A0001 /* Build configuration list for PBXNativeTarget "FancyZonesMacApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1F7D2B22C0A0001000A0001 /* Debug */,
+				A1F7D2B42C0A0001000A0001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1F7D2C22C0A0001000A0001 /* Build configuration list for PBXProject "FancyZonesMacApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1F7D2B02C0A0001000A0001 /* Debug */,
+				A1F7D2B12C0A0001000A0001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1F7D29D2C0A0001000A0001 /* Project object */;
+}
