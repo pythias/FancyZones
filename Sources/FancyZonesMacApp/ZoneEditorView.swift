@@ -72,8 +72,8 @@ struct ZoneEditorView: View {
                 Rectangle()
                     .fill(Color.black.opacity(0.02))
                 if overlayState.isVisible {
-                    ForEach(Array(layoutEngine.makeZones(for: zoneStore.selectedLayout, in: proxy.frame(in: .local)).enumerated()), id: \.
-                        element.id) { index, zone in
+                    let zones = layoutEngine.makeZones(for: zoneStore.selectedLayout, in: proxy.frame(in: .local))
+                    ForEach(Array(zones.enumerated()), id: \.offset) { index, zone in
                         RoundedRectangle(cornerRadius: 10)
                             .strokeBorder(style: StrokeStyle(lineWidth: 2, dash: [6, 4]))
                             .foregroundColor(overlayState.highlightIndex == index ? .blue : .gray)
