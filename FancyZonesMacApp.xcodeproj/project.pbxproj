@@ -57,7 +57,7 @@
 /* Begin PBXNativeTarget section */
 		A1F7D2A02C0A0001000A0001 /* FancyZonesMacApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1F7D2B32C0A0001000A0001 /* Build configuration list for PBXNativeTarget "FancyZonesMacApp" */;
+			buildConfigurationList = A1F7D2C12C0A0001000A0001 /* Build configuration list for PBXNativeTarget "FancyZonesMacApp" */;
 			buildPhases = (
 				A1F7D2A12C0A0001000A0001 /* Sources */,
 			);
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A1F7D2B12C0A0001000A0001 /* Build configuration list for PBXProject "FancyZonesMacApp" */;
+			buildConfigurationList = A1F7D2C22C0A0001000A0001 /* Build configuration list for PBXProject "FancyZonesMacApp" */;
 			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -165,7 +165,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A1F7D2B32C0A0001000A0001 /* Build configuration list for PBXNativeTarget "FancyZonesMacApp" */ = {
+		A1F7D2C12C0A0001000A0001 /* Build configuration list for PBXNativeTarget "FancyZonesMacApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A1F7D2B22C0A0001000A0001 /* Debug */,
@@ -174,7 +174,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		A1F7D2B12C0A0001000A0001 /* Build configuration list for PBXProject "FancyZonesMacApp" */ = {
+		A1F7D2C22C0A0001000A0001 /* Build configuration list for PBXProject "FancyZonesMacApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A1F7D2B02C0A0001000A0001 /* Debug */,
